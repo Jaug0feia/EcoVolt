@@ -1,0 +1,171 @@
+body{
+    width: 100%;
+    background-color: rgb(184, 252, 220);
+    background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.7)),
+    url("/imagens/tijolo.jpg");
+  background-size: repeat; /* ou repeat, se for textura pequena */
+  background-position: center;   
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+.header{
+  display: flex;              
+  justify-content: space-between; 
+  align-items: center;       
+  padding: 15px 30px;
+  background-color: #b9ffa8; 
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+}
+
+.nav ul li{
+margin-left: 30px;
+}
+
+.nav ul li a{
+  text-decoration: none;
+  color: rgb(2, 1, 19);
+  font-size: 25px;
+  font-weight: bold;
+  font-family: 'Roboto', sans-serif;
+}
+
+.menu{
+    background-color: rgb(228, 255, 198);
+    width: 100%;
+    height: 100px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.ecovolt{
+ font-size: 65px;
+  font-weight: bold;
+  color: rgb(0, 20, 1);
+font-family: 'Iceberg', sans-serif;
+margin-left: 70px;
+}
+
+.container{
+      min-height:100vh;
+      background-image: url('/imagens/fundo.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 4px solid black;
+    }
+.box{
+    width: 100%;
+    max-width: 533px;
+    background-color: transparent;
+    padding: 35px;
+    font-family: 'Roboto', sans-serif;
+    backdrop-filter: blur(0px);
+    border: 2px solid white;
+    overflow: hidden;
+    transition: backdrop-filter 1s;
+}
+.text{
+color: white;
+position: relative;
+top: 200px;
+transition: top 1s;
+}
+
+.box:hover .text{
+top: 0;
+}
+
+.box:hover {
+    backdrop-filter: blur(10px);
+}
+
+.imagens{
+    height: 450px;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.3);
+}
+
+.detalhes{
+    width: 100%;
+    height: 260px;
+    padding-top: 15px;
+    font-family: 'Roboto', sans-serif;
+    color: white;
+    font-size: 25px;
+    color: rgb(2, 1, 19);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.3);
+    background-color: rgb(227, 245, 227, 0.3)
+}
+
+.qdd{
+    border-radius: 20px;
+    border: 2px black solid;
+}
+
+.titulos{
+    font-family: 'Roboto', sans-serif;
+    color: rgb(2, 1, 19);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    letter-spacing: 5px;
+}
+
+.empresa{
+    font-family: 'Molengo', sans-serif;
+    color: rgb(2, 1, 19);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    margin-top: 50px;
+    margin: auto;
+    width: 1125px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.3);
+    padding: 35px;
+}
+
+.logo{
+    margin-top: 50px;
+    border: 3px solid black;
+}
+
+.contato{
+    font-family: 'Roboto', sans-serif;
+    color: rgb(2, 1, 19);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    margin-top: 50px;
+    gap: 150px;
+    padding-bottom: 50px;
+}
+
+
+   /*background-color: rgb(228, 255, 255);*/
